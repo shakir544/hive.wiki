@@ -15,12 +15,29 @@ Welcome to the bigData wiki!
 * Fields Delimiter 
 * Line Delimiters 
 * File Formats 
-* External VS Internal Vs Managed tables
+* External, Managed tables
 * Partitioned 
 * Non-Partitioned 
 * CTAS ( Create table as Select) 
+* Location 
 
 ### Add/Drop/Truncate - Partitions/Buckets 
 * Partitioning ( similar to List Partitioning) 
 * Bucketing (Similar to Hash Partitioning) 
+
+### Describe Tables 
+* Describe 
+* Describe Extended 
+* Describe formatted
+
+### Views
+
+## Physical Data Modeling
+* File Formats 
+* convert Data types 
+* Determine delimiter ( Field, Line) 
+* Determine formats for null values
+* Redundancy 
+* Determine partitioning/bucketing strategy 
+* 
 
