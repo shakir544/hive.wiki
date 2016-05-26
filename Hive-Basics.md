@@ -37,5 +37,8 @@
 * Determine formats for null values
 * Redundancy 
 * Determine partitioning/bucketing strategy 
-* 
+
+### Hive Partitions 
+## Static Partition 
+## Dynamic Partition 
 
