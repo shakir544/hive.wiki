@@ -1,4 +1,4 @@
-* * * HDFS Compression 
+**  HDFS Compression 
 
 1.	MapR Compression: http://www.mapr.com/doc/display/MapR/Compression
 2.	A nice discussion of compression options: 
