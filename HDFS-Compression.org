@@ -1,0 +1,10 @@
+* * * HDFS Compression 
+
+1.	MapR Compression: http://www.mapr.com/doc/display/MapR/Compression
+2.	A nice discussion of compression options: 
+http://blog.cloudera.com/blog/2009/11/hadoop-at-twitter-part-1-splittable-lzo-compression/
+3.	How to manually compress with a streaming map reduce job: 
+http://stackoverflow.com/questions/7153087/hadoop-compress-file-in-hdfs
+4.	A good, and recent, discussion of Compression Options:
+http://www.slideshare.net/Hadoop_Summit/singh-kamat-june27425pmroom210c
+
